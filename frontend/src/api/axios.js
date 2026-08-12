@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://your-render-url.onrender.com/api',
+  baseURL: 'https://task-manager-bav0.onrender.com/api',
 });
 
 api.interceptors.request.use((config) => {
